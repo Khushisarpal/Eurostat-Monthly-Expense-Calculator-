@@ -1,5 +1,4 @@
-# Eurostat-Monthly-Expense-Calculator-
-Power BI dashboard comparing student cost of living across 17 EU cities using Numbeo &amp; Eurostat data — benchmarks part-time income against real rent, grocery, and living expenses to flag which cities are actually affordable.
+
 # 🇪🇺 Eurostat Monthly Expense Calculator
 
 A Power BI dashboard that estimates and compares the true monthly cost of living for students across major European cities, combining Numbeo and Eurostat data to answer one question: **can a student actually afford to live here on a part-time income?**
